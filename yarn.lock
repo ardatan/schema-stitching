@@ -1740,7 +1740,7 @@
     "@graphql-tools/utils" "^13.2.3"
     tslib "^2.4.0"
 
-"@graphql-tools/stitch@^10.1.23":
+"@graphql-tools/stitch@^10.4.6":
   version "10.4.6"
   resolved "https://registry.yarnpkg.com/@graphql-tools/stitch/-/stitch-10.4.6.tgz#b68a988e582852affc7e25711762d8c28fd753a5"
   integrity sha512-0fRnhUMAN7AhkQHofjBXzkFxZidKjI5Vhw78SfJBBiV1Cu4qYfTl93EUIxk0TNfy8S5nYWD5jiyD8ujapCxzHw==
