@@ -74,7 +74,7 @@
   "resolutions": {
     "@xmldom/xmldom": "0.9.12",
     "cookie": "2.0.2",
-    "cross-spawn": "7.1.2",
+    "cross-spawn": "8.0.0",
     "esbuild": "^0.28.0",
     "estree-util-value-to-estree": "^3.3.3",
     "form-data": "4.0.6",
