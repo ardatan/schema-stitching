@@ -17,10 +17,10 @@ const products = [
   { id: '2', stock: 200 },
 ];
 
-const { stitchingDirectivesTypeDefs, stitchingDirectivesValidator } = stitchingDirectives();
+const { allStitchingDirectivesTypeDefs, stitchingDirectivesValidator } = stitchingDirectives();
 
 const typeDefs = /* GraphQL */ `
-  ${stitchingDirectivesTypeDefs}
+  ${allStitchingDirectivesTypeDefs}
   type Product {
     id: ID!
     stock: Int!

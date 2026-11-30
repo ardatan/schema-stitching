@@ -17,10 +17,10 @@ const products = [
   { id: '2', name: 'Product 2' },
 ];
 
-const { stitchingDirectivesTypeDefs, stitchingDirectivesValidator } = stitchingDirectives();
+const { allStitchingDirectivesTypeDefs, stitchingDirectivesValidator } = stitchingDirectives();
 
 const typeDefs = /* GraphQL */ `
-  ${stitchingDirectivesTypeDefs}
+  ${allStitchingDirectivesTypeDefs}
   type Product @canonical {
     id: ID!
     name: String!

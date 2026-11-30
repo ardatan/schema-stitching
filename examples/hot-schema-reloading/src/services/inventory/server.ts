@@ -3,10 +3,10 @@ import { GraphQLError } from 'graphql';
 import { createSchema, createYoga } from 'graphql-yoga';
 import { stitchingDirectives } from '@graphql-tools/stitching-directives';
 
-const { stitchingDirectivesValidator, stitchingDirectivesTypeDefs } = stitchingDirectives();
+const { stitchingDirectivesValidator, allStitchingDirectivesTypeDefs } = stitchingDirectives();
 
 const typeDefs = /* GraphQL */ `
-  ${stitchingDirectivesTypeDefs}
+  ${allStitchingDirectivesTypeDefs}
   type Product {
     upc: ID!
     inStock: Boolean

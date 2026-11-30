@@ -2,10 +2,10 @@ import { GraphQLError } from 'graphql';
 import { createSchema } from 'graphql-yoga';
 import { stitchingDirectives } from '@graphql-tools/stitching-directives';
 
-const { stitchingDirectivesTypeDefs, stitchingDirectivesValidator } = stitchingDirectives();
+const { allStitchingDirectivesTypeDefs, stitchingDirectivesValidator } = stitchingDirectives();
 
 const typeDefs = /* GraphQL */ `
-  ${stitchingDirectivesTypeDefs}
+  ${allStitchingDirectivesTypeDefs}
   "Represents a retail product."
   type Product @canonical {
     "The Univeral Product Code (UPC) of this product."
