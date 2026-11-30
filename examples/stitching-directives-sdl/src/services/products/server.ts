@@ -3,10 +3,10 @@ import { GraphQLError } from 'graphql';
 import { createSchema, createYoga } from 'graphql-yoga';
 import { stitchingDirectives } from '@graphql-tools/stitching-directives';
 
-const { stitchingDirectivesTypeDefs, stitchingDirectivesValidator } = stitchingDirectives();
+const { allStitchingDirectivesTypeDefs, stitchingDirectivesValidator } = stitchingDirectives();
 
 const typeDefs = /* GraphQL */ `
-  ${stitchingDirectivesTypeDefs}
+  ${allStitchingDirectivesTypeDefs}
   "Represents a Product available for resale."
   type Product @canonical {
     "The primary key of this product."

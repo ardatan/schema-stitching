@@ -3,10 +3,10 @@ import { GraphQLError } from 'graphql';
 import { createSchema, createYoga } from 'graphql-yoga';
 import { stitchingDirectives } from '@graphql-tools/stitching-directives';
 
-const { stitchingDirectivesTypeDefs, stitchingDirectivesValidator } = stitchingDirectives();
+const { allStitchingDirectivesTypeDefs, stitchingDirectivesValidator } = stitchingDirectives();
 
 const typeDefs = /* GraphQL */ `
-  ${stitchingDirectivesTypeDefs}
+  ${allStitchingDirectivesTypeDefs}
   type Review {
     id: ID!
     body: String

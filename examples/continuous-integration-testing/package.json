@@ -9,9 +9,9 @@
   },
   "dependencies": {
     "@graphql-tools/delegate": "^13.0.0",
-    "@graphql-tools/executor-http": "^3.0.2",
+    "@graphql-tools/executor-http": "^4.0.0",
     "@graphql-tools/stitch": "^11.0.0",
-    "@graphql-tools/stitching-directives": "^4.0.23",
+    "@graphql-tools/stitching-directives": "^5.0.0",
     "graphql": "^17.0.0",
     "graphql-yoga": "^6.0.0"
   },
