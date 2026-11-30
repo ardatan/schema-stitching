@@ -1600,6 +1600,14 @@
     "@envelop/core" "^5.4.0"
     "@graphql-tools/utils" "^12.1.0"
 
+"@graphql-tools/executor-common@^2.0.0":
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/executor-common/-/executor-common-2.0.0.tgz#bb4af3ca0d9372c727799e105cddb884e85bc020"
+  integrity sha512-ZRicbrytnBKNYERp+d4nlxojlfB0aijMxXjlOPYTTokojUx8HKS9dCi+O4AuFHqx69cwfxzbjjeu051rBoD/iA==
+  dependencies:
+    "@envelop/core" "^6.0.1"
+    "@graphql-tools/utils" "^13.2.2"
+
 "@graphql-tools/executor-graphql-ws@^3.0.1":
   version "3.2.2"
   resolved "https://registry.yarnpkg.com/@graphql-tools/executor-graphql-ws/-/executor-graphql-ws-3.2.2.tgz#9691516742448a797bdc071d199eca18dad044e7"
@@ -1613,7 +1621,7 @@
     tslib "^2.8.1"
     ws "^8.21.0"
 
-"@graphql-tools/executor-http@^3.0.2", "@graphql-tools/executor-http@^3.6.2":
+"@graphql-tools/executor-http@^3.0.2":
   version "3.6.2"
   resolved "https://registry.yarnpkg.com/@graphql-tools/executor-http/-/executor-http-3.6.2.tgz#cc2acfc795dad10a70477b63bc7cc52e502b49e5"
   integrity sha512-F3OuO/FEf7o6Jj8INxWfm1A8rW2NIjINn6ovHs57kTtfy+FNB/P8YI3mqme1Qsg2OB2BxQTEmYcYJiv4lR/o2A==
@@ -1627,6 +1635,21 @@
     "@whatwg-node/promise-helpers" "^1.3.2"
     meros "^1.3.2"
     tslib "^2.8.1"
+
+"@graphql-tools/executor-http@^4.0.0":
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/executor-http/-/executor-http-4.0.0.tgz#a93a59129ea36c21e6748224f576dd217959e42d"
+  integrity sha512-ACRAp2z7HFq7SFhZ0xFWxC3ptuGCUVkoRxCCJSp5DxWO4Ip2TiyUl162gcsyKCqkdlbCT5/ZV93q5tBaun6szA==
+  dependencies:
+    "@graphql-hive/signal" "^3.0.0"
+    "@graphql-tools/executor-common" "^2.0.0"
+    "@graphql-tools/utils" "^13.2.2"
+    "@repeaterjs/repeater" "^3.1.0"
+    "@whatwg-node/disposablestack" "^0.1.0"
+    "@whatwg-node/fetch" "^0.12.1"
+    "@whatwg-node/promise-helpers" "^2.0.2"
+    meros "^1.3.2"
+    tslib "^2.9.1"
 
 "@graphql-tools/executor@^2.0.1":
   version "2.1.0"
@@ -1652,25 +1675,25 @@
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.4.0"
 
-"@graphql-tools/federation@^4.4.7":
-  version "4.6.7"
-  resolved "https://registry.yarnpkg.com/@graphql-tools/federation/-/federation-4.6.7.tgz#f9366f3f770527bfd96b69fd223d92b73b05d667"
-  integrity sha512-rXIOn46CSVlVrir+Yb+w46jcAnvNoBPtrR3d5WsncEPMGLNx/ZKTUl4FhTbM3JACCvXw0rttIVyspaiVXjkCcA==
+"@graphql-tools/federation@^5.0.0":
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/federation/-/federation-5.0.0.tgz#ca81eab48f85968ed8178bba7baf57d5f2ef9e5d"
+  integrity sha512-jeyL4nDb4qfbUmlTcJ7gehFJvo3EAavGTxzmeW2Jmaf809+FJRLw1QrjS01sN9lwQeSgZ/Fk2nt2mhpCy800Uw==
   dependencies:
-    "@graphql-tools/delegate" "^12.3.6"
-    "@graphql-tools/executor" "^2.0.1"
-    "@graphql-tools/executor-http" "^3.6.2"
-    "@graphql-tools/merge" "^9.2.4"
-    "@graphql-tools/schema" "^10.1.1"
-    "@graphql-tools/stitch" "^10.4.6"
-    "@graphql-tools/utils" "^12.1.0"
-    "@graphql-tools/wrap" "^11.2.8"
-    "@graphql-yoga/typed-event-target" "^3.0.2"
-    "@whatwg-node/disposablestack" "^0.0.6"
+    "@graphql-tools/delegate" "^13.0.0"
+    "@graphql-tools/executor" "^4.1.8"
+    "@graphql-tools/executor-http" "^4.0.0"
+    "@graphql-tools/merge" "^10.0.9"
+    "@graphql-tools/schema" "^11.0.9"
+    "@graphql-tools/stitch" "^11.0.0"
+    "@graphql-tools/utils" "^13.2.2"
+    "@graphql-tools/wrap" "^12.0.0"
+    "@graphql-yoga/typed-event-target" "^4.0.0"
+    "@whatwg-node/disposablestack" "^0.1.0"
     "@whatwg-node/events" "^0.1.2"
-    "@whatwg-node/fetch" "^0.10.13"
-    "@whatwg-node/promise-helpers" "^1.3.2"
-    tslib "^2.8.1"
+    "@whatwg-node/fetch" "^0.12.1"
+    "@whatwg-node/promise-helpers" "^2.0.2"
+    tslib "^2.9.1"
 
 "@graphql-tools/merge@^10.0.10", "@graphql-tools/merge@^10.0.9":
   version "10.0.10"
@@ -1822,7 +1845,7 @@
     "@whatwg-node/events" "^0.1.0"
     tslib "^2.8.1"
 
-"@graphql-yoga/typed-event-target@^3.0.2", "@graphql-yoga/typed-event-target@^3.0.3":
+"@graphql-yoga/typed-event-target@^3.0.3":
   version "3.0.3"
   resolved "https://registry.yarnpkg.com/@graphql-yoga/typed-event-target/-/typed-event-target-3.0.3.tgz#b3318f9c88ebbf8c657a88afa9c4452bcefc7e1e"
   integrity sha512-j/EgVfZSzKA2lVeiZ0un8E2eVIqWa9Woyqta4A40ht1M93ui9CDVHU6pmphoQTpFa92BNbMVexXdOtMQk8LCjA==
@@ -4168,7 +4191,7 @@
     "@whatwg-node/node-fetch" "^0.8.3"
     urlpattern-polyfill "^10.0.0"
 
-"@whatwg-node/fetch@^0.12.0":
+"@whatwg-node/fetch@^0.12.0", "@whatwg-node/fetch@^0.12.1":
   version "0.12.1"
   resolved "https://registry.yarnpkg.com/@whatwg-node/fetch/-/fetch-0.12.1.tgz#81eaba6caaf3615987be27133d1b52d5308ec7a6"
   integrity sha512-MjSXerFVxhWwPXZMNp4b4Q3WZMEIqzinHVWuH5tF2LNGy4hHypqPJCNpaR6bEZbaGdlH+r5dRAmQ8bxowcetjQ==
@@ -5022,14 +5045,13 @@ cross-inspect@1.0.1:
   dependencies:
     tslib "^2.4.0"
 
-cross-spawn@7.1.2, cross-spawn@^7.0.3, cross-spawn@^7.0.6:
-  version "7.1.2"
-  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-7.1.2.tgz#3e2739b30512a074fd9d40681f087ec1dc961f43"
-  integrity sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==
+cross-spawn@8.0.0, cross-spawn@^7.0.3, cross-spawn@^7.0.6:
+  version "8.0.0"
+  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-8.0.0.tgz#5b2fb4573ce3b8cb525633183645b29332f42930"
+  integrity sha512-2/KkEzBTPqb9q9+cS43hbAmkAeD9WDSNAwXbwJz4bRbntJnMpFamzCCDfhzgGIp8HnZ8dkSmhPpcHGWTGlqd3g==
   dependencies:
-    path-key "^3.1.0"
+    path-key "^4.0.0"
     shebang-command "^2.0.0"
-    which "^2.0.1"
 
 csstype@^3.2.2:
   version "3.2.4"
@@ -6421,14 +6443,13 @@ glob-parent@^6.0.2:
   dependencies:
     is-glob "^4.0.3"
 
-glob@14.0.7, glob@^10.4.1, glob@^13.0.6, glob@^7.1.3:
-  version "14.0.7"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-14.0.7.tgz#ad4672ab744e8dc0e6479e8bdfb74d04c7b0693e"
-  integrity sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==
+glob@15.0.0, glob@^10.4.1, glob@^13.0.6, glob@^7.1.3:
+  version "15.0.0"
+  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.0.tgz#24c9eee52c056525883ffe2a857b51ba8508922c"
+  integrity sha512-tiRK5MxAsWTadBLU7T3r2hanLM785BdqH9cfQ9wSTQNU+yULR5gTNiHjB1jpp88qIbX1U+rdrCUXhNv9A2G91g==
   dependencies:
     minimatch "^11.0.5"
-    minipass "^7.1.3"
-    path-scurry "^3.0.0"
+    path-scurry "^4.1.0"
 
 globals@^14.0.0:
   version "14.0.0"
@@ -7178,11 +7199,6 @@ isarray@^2.0.5:
   resolved "https://registry.yarnpkg.com/isarray/-/isarray-2.0.5.tgz#8af1e4c1221244cc62459faf38940d4e644a5723"
   integrity sha512-xHjhDr3cNBK0BzdUJSPXZntQUx/mwMS5Rw4A7lPJ90XGAO6ISP/ePDNuo0vhqOZU+UD5JoodwCAAoZQd3FeAKw==
 
-isexe@^2.0.0:
-  version "2.0.0"
-  resolved "https://registry.yarnpkg.com/isexe/-/isexe-2.0.0.tgz#e8fbf374dc556ff8947a10dcb0572d633f2cfa10"
-  integrity sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==
-
 isows@^1.0.7:
   version "1.0.8"
   resolved "https://registry.yarnpkg.com/isows/-/isows-1.0.8.tgz#acbb835de742d8bc894787e00a81db0f193f3485"
@@ -7928,11 +7944,6 @@ lru-cache@^10.0.0:
   version "10.4.3"
   resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-10.4.3.tgz#410fc8a17b70e598013df257c2446b7f3383f119"
   integrity sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==
-
-lru-cache@^11.0.0:
-  version "11.5.4"
-  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.5.4.tgz#6073dda1feb2a438e568f791fd13fffa223be76f"
-  integrity sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==
 
 lru-cache@^5.1.1:
   version "5.1.1"
@@ -8755,11 +8766,6 @@ minimist@^1.2.0, minimist@^1.2.6, minimist@^1.2.8:
   resolved "https://registry.yarnpkg.com/minimist/-/minimist-1.2.8.tgz#c1a464e7693302e082a075cee0c057741ac4772c"
   integrity sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==
 
-minipass@^7.1.2, minipass@^7.1.3:
-  version "7.1.3"
-  resolved "https://registry.yarnpkg.com/minipass/-/minipass-7.1.3.tgz#79389b4eb1bb2d003a9bba87d492f2bd37bdc65b"
-  integrity sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==
-
 mj-context-menu@^0.6.1:
   version "0.6.1"
   resolved "https://registry.yarnpkg.com/mj-context-menu/-/mj-context-menu-0.6.1.tgz#a043c5282bf7e1cf3821de07b13525ca6f85aa69"
@@ -9277,7 +9283,7 @@ path-is-inside@1.0.2:
   resolved "https://registry.yarnpkg.com/path-is-inside/-/path-is-inside-1.0.2.tgz#365417dede44430d1c11af61027facf074bdfc53"
   integrity sha512-DUWJr3+ULp4zXmol/SZkFf3JGsS9/SIv+Y3Rt93/UjPpDpklB5f1er4O3POIbUuUJ3FXgqte2Q7SrU6zAqwk8w==
 
-path-key@^3.0.0, path-key@^3.1.0:
+path-key@^3.0.0:
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/path-key/-/path-key-3.1.1.tgz#581f6ade658cbba65a0d3380de7753295054f375"
   integrity sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q==
@@ -9292,13 +9298,10 @@ path-parse@^1.0.7:
   resolved "https://registry.yarnpkg.com/path-parse/-/path-parse-1.0.7.tgz#fbc114b60ca42b30d9daf5858e4bd68bbedb6735"
   integrity sha512-LDJzPVEEEPR+y48z93A0Ed0yXb8pAByGWo/k5YYdYgpY2/2EsOsksJrq7lOHxryrVOn1ejG6oAp8ahvOIQD8sw==
 
-path-scurry@^3.0.0:
-  version "3.0.3"
-  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-3.0.3.tgz#c62767ea4ee5ed008105041b93586d4df7f288b6"
-  integrity sha512-Ie3c3F+7WJOUCr0r8V8uEunY5Sj4PGFDoBZvFw7JmHJs/+H5GZK+GsIM8tHMcZy7c27Zj+U1NOcVzqlC7tBJpg==
-  dependencies:
-    lru-cache "^11.0.0"
-    minipass "^7.1.2"
+path-scurry@^4.1.0:
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-4.1.0.tgz#47642fbbd383557982af4b3b533e34fbe7748ab2"
+  integrity sha512-V/lmmLwmIUkQzwMR7vAvmTfFH6Pq3QLJryRRO7QSEH5ZpjxpWXA5hGVH1fVnUaT8q8qb1J08NGaaTu501JLRnA==
 
 path-to-regexp@3.3.0:
   version "3.3.0"
@@ -11188,13 +11191,6 @@ which-typed-array@^1.1.16, which-typed-array@^1.1.19:
     get-proto "^1.0.1"
     gopd "^1.2.0"
     has-tostringtag "^1.0.2"
-
-which@^2.0.1:
-  version "2.0.2"
-  resolved "https://registry.yarnpkg.com/which/-/which-2.0.2.tgz#7c6a8dd0a636a0327e10b59c9286eee93f3f51b1"
-  integrity sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA==
-  dependencies:
-    isexe "^2.0.0"
 
 wicked-good-xpath@1.3.0:
   version "1.3.0"
