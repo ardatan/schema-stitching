@@ -122,7 +122,7 @@
     "@types/jsesc" "^2.5.0"
     jsesc "^3.0.2"
 
-"@babel/helper-annotate-as-pure@^8.0.0", "@babel/helper-annotate-as-pure@^8.1.5":
+"@babel/helper-annotate-as-pure@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-annotate-as-pure/-/helper-annotate-as-pure-8.1.5.tgz#d072d2109f40a682b3841bef5f823f8b6fc4e448"
   integrity sha512-cRAn+9zU9NkP5tMcp39us190dtl6zxdKeOsqL/TaKeRuO63PvZWmAOWD9W+bP+RjeS9oucfqo1XnULeZdj2+1w==
@@ -151,7 +151,7 @@
     flru "1.0.2"
     verkit "^0.5.0"
 
-"@babel/helper-create-class-features-plugin@^8.1.4", "@babel/helper-create-class-features-plugin@^8.1.5":
+"@babel/helper-create-class-features-plugin@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-create-class-features-plugin/-/helper-create-class-features-plugin-8.1.5.tgz#12c3cd3a84f4ee6fb65aafa2768677c7f3d49518"
   integrity sha512-NwrJMZx5NzlXIusYPgAKBgma6kUE1bPjA5ll6NyTPuOriBlUQJZL91WG6pZjuL+KHDTh3v93DyxqBsDiUKt72Q==
@@ -261,7 +261,7 @@
     "@babel/helper-optimise-call-expression" "^8.1.5"
     "@babel/traverse" "^8.1.5"
 
-"@babel/helper-skip-transparent-expression-wrappers@^8.1.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
+"@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.5.tgz#3dae503a98d17917f0b35daf1a053a043d214a68"
   integrity sha512-xYWSTUqwlURgTt2Pslm46GaGUzxC3bdQMjqNRvkRtmZrzDU7jz5AOhdMOY6mPgHbb4iegjpJevlWFm87WXtoZw==
@@ -294,7 +294,7 @@
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-option/-/helper-validator-option-7.29.7.tgz#cf315be940213b354eb4abcc0bd01ebe3f73bc2a"
   integrity sha512-N9ZErrD+yW5geCDtBqnOoxmR8+tNKiGuxKlDpuJxfsqpa2dFcexaziGAE/qoHLiDDreVNMupxGmSoNlyvsA3gw==
 
-"@babel/helper-validator-option@^8.0.0", "@babel/helper-validator-option@^8.1.5":
+"@babel/helper-validator-option@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-option/-/helper-validator-option-8.1.5.tgz#c190f168815b173fbf7b2503a09acff220adb504"
   integrity sha512-56nVERcpvmUXKOZTalX2CY2AC1/TXGAzXOsvheWYbxOXOJQHHk3SaB5ONz/DNDt/dLeJ/eXhLPn8L3pvCKJA4A==
@@ -518,12 +518,12 @@
   dependencies:
     "@babel/helper-plugin-utils" "^7.29.7"
 
-"@babel/plugin-syntax-typescript@^8.0.3":
-  version "8.0.3"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-syntax-typescript/-/plugin-syntax-typescript-8.0.3.tgz#695e5768ff9f2f83289c6dee5b1dc734becd0c59"
-  integrity sha512-jmTPwps7oSQSZaV1SxkQ3C12UWyufGysGc5OzDpZzvPAIX4mO7dJT3hoqkWVrSImvkcMiknir1iLN1SNV/CZzg==
+"@babel/plugin-syntax-typescript@^8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-syntax-typescript/-/plugin-syntax-typescript-8.1.5.tgz#e2acdef72b211e22e770400543e63747487bd330"
+  integrity sha512-H4x4MM9ebY9XBOU2YuQ2L2W7/N1ltsnAdqKaC3AMU3nz2zswzF+WuQLRvcCPkpENQ4Ksl/woRAoxCjvw5k9YKQ==
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-arrow-functions@^8.1.5":
   version "8.1.5"
@@ -712,7 +712,7 @@
     "@babel/helper-module-transforms" "^8.1.5"
     "@babel/helper-plugin-utils" "^8.1.5"
 
-"@babel/plugin-transform-modules-commonjs@^8.0.1", "@babel/plugin-transform-modules-commonjs@^8.1.5":
+"@babel/plugin-transform-modules-commonjs@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/plugin-transform-modules-commonjs/-/plugin-transform-modules-commonjs-8.1.5.tgz#fbf307cf5bf77fdb3574999ed885cccb227291fc"
   integrity sha512-D+ZEgs1gtQUgc5Y3EAkqw3nvycUt67uaWmW+sn0InLJjzeWhp0PtkkTlu2xnTYkl8P4izdRcP9aYFGUelkqjWg==
@@ -888,16 +888,16 @@
   dependencies:
     "@babel/helper-plugin-utils" "^8.1.5"
 
-"@babel/plugin-transform-typescript@^8.0.6":
-  version "8.1.4"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-typescript/-/plugin-transform-typescript-8.1.4.tgz#1a7f52189d6dfcafc6b3e721ee63ad4ff80ae6c3"
-  integrity sha512-LeRX3hsqYfxS6fkXG3Bd9TypKYyqhQ4dqx6EKwgtSgE1k3C45Is7rX9YtTjqBGMCcm/ptK95cC9SaPDGGWiySA==
+"@babel/plugin-transform-typescript@^8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-typescript/-/plugin-transform-typescript-8.1.5.tgz#51283b9a90171920017c317a806548137c7d7897"
+  integrity sha512-2Xh4x4LJhxKGf4aJWeFoR3gscwJN3EDHBVRwEujKDPsZtl3AON51cfqJqWdIEJ2Zvl4oE/bK0wShOqXGTWRaAA==
   dependencies:
-    "@babel/helper-annotate-as-pure" "^8.0.0"
-    "@babel/helper-create-class-features-plugin" "^8.1.4"
-    "@babel/helper-plugin-utils" "^8.0.1"
-    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.0"
-    "@babel/plugin-syntax-typescript" "^8.0.3"
+    "@babel/helper-annotate-as-pure" "^8.1.5"
+    "@babel/helper-create-class-features-plugin" "^8.1.5"
+    "@babel/helper-plugin-utils" "^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.5"
+    "@babel/plugin-syntax-typescript" "^8.1.5"
 
 "@babel/plugin-transform-unicode-escapes@^8.1.5":
   version "8.1.5"
@@ -1010,15 +1010,15 @@
     "@babel/types" "^8.0.0"
     esutils "^2.0.2"
 
-"@babel/preset-typescript@8.0.7":
-  version "8.0.7"
-  resolved "https://registry.yarnpkg.com/@babel/preset-typescript/-/preset-typescript-8.0.7.tgz#c31c9b7d3c976872775c72b96b9c8dea98a70bba"
-  integrity sha512-sUFLFphAG6YNjCnJpSKpyoNxkfyeM2KNuUjJJN0R6dZusMcK2V3Fg11MVHPFvb37AZeDNocc+xM748vdh9z82Q==
+"@babel/preset-typescript@8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/preset-typescript/-/preset-typescript-8.1.5.tgz#b90b1ff7e23f9297ed411f86ffcfdd1b0017e30e"
+  integrity sha512-m8J8PgQnSc1reeGEzD5q5UYms9Nijqh3btDmcd/BbslDdiDzxilJ5n/EQje3uZePrpqBBKpOYlqdu9awaOiX+g==
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
-    "@babel/helper-validator-option" "^8.0.0"
-    "@babel/plugin-transform-modules-commonjs" "^8.0.1"
-    "@babel/plugin-transform-typescript" "^8.0.6"
+    "@babel/helper-plugin-utils" "^8.1.5"
+    "@babel/helper-validator-option" "^8.1.5"
+    "@babel/plugin-transform-modules-commonjs" "^8.1.5"
+    "@babel/plugin-transform-typescript" "^8.1.5"
 
 "@babel/template@^7.29.7":
   version "7.29.7"
