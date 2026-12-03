@@ -68,7 +68,7 @@
     "jest": "30.5.2",
     "lint-staged": "17.6.3",
     "patch-package": "8.0.1",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "typescript": "7.0.2"
   },
   "resolutions": {
