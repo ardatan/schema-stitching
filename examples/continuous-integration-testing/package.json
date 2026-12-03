@@ -19,7 +19,7 @@
     "@babel/core": "8.1.5",
     "@babel/plugin-transform-class-properties": "8.1.5",
     "@babel/preset-env": "8.1.5",
-    "@babel/preset-typescript": "8.0.7",
+    "@babel/preset-typescript": "8.1.5",
     "@graphql-tools/mock": "^10.0.0",
     "@graphql-tools/utils": "^13.0.0",
     "@types/jest": "^30.0.0",
