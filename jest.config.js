@@ -3,7 +3,12 @@ const CI = !!process.env.CI;
 
 const ROOT_DIR = __dirname;
 
-const ESM_PACKAGES = ['uuid'];
+const ESM_PACKAGES = [
+  'uuid',
+  // executor-http CJS build requires ESM-only extract-files
+  'extract-files',
+  'is-plain-obj',
+];
 
 module.exports = {
   testEnvironment: 'node',
