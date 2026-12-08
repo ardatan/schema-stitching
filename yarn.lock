@@ -1197,13 +1197,13 @@
   dependencies:
     tslib "^2.4.0"
 
-"@envelop/core@^6.0.1":
-  version "6.0.1"
-  resolved "https://registry.yarnpkg.com/@envelop/core/-/core-6.0.1.tgz#9d3c29071f9d49f8b9fa2a7c98eec5d0ce5aa143"
-  integrity sha512-wFH1atHzCeK+iFOpWOdbpybDh9SIujMsLMDxH4WvVGa/SIMZ4ktLxH4/7Zqr9d4pT7O1r6eDQd3j981OfusZtQ==
+"@envelop/core@^6.0.1", "@envelop/core@^6.0.2":
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/@envelop/core/-/core-6.0.2.tgz#9d463ff0a655d15d5db5c32cfdaa7d69093a8b6c"
+  integrity sha512-ij63axb9Pq+fpdXWA2JFiV8Kg/GV2oJfbCgv73M+Rih1pdhQBr/fA9ixPpdRuTYqdsTIW1bvRiVQS140Hvz8DA==
   dependencies:
     "@envelop/instrumentation" "^2.0.1"
-    "@envelop/types" "^6.0.1"
+    "@envelop/types" "^6.0.2"
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.5.0"
 
@@ -1215,10 +1215,10 @@
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.5.0"
 
-"@envelop/types@^6.0.1":
-  version "6.0.1"
-  resolved "https://registry.yarnpkg.com/@envelop/types/-/types-6.0.1.tgz#5dffdb48fa030ac849ecade0e3aeafabcfb993f4"
-  integrity sha512-3XOc8X4FRZdKFMmSVDlHJSBIK4jKtzBpnnoKwI7Qoq1k8aqpYHJg2IXnNKpdOubB9xKsWZvIlqSCOWtAg4td+A==
+"@envelop/types@^6.0.2":
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/@envelop/types/-/types-6.0.2.tgz#9025e5c1fd84b741645e4f9de339268d222541bc"
+  integrity sha512-KL+uTonR2rFX3kbQnnPjvVGoBHzhZ1wL3I3DBOoj78ZrjKAFHntQH+1ASY0WrFVNjMYubyznKxfqKGZCbAsUsA==
   dependencies:
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.5.0"
@@ -6397,11 +6397,11 @@ graphql-ws@^6.0.0, graphql-ws@^6.4.3:
   integrity sha512-VfRzD/1Nq2cw36V/N/ZTDh8htDCiz68fNTqCCEFeC98yox2BoCUePL4LjtXHSh/MwHeKyg9enm5N7V4zfZ4FQg==
 
 graphql-yoga@^6.0.0:
-  version "6.1.1"
-  resolved "https://registry.yarnpkg.com/graphql-yoga/-/graphql-yoga-6.1.1.tgz#6faf66f6280c4952baeb4ae1ee0c14c782c42a4a"
-  integrity sha512-N5LXp9W6o0sStOI7ILkhzYr4NSlf1PXgxHFH3/iCqaJDxm+xPT41nYOGtK+3brpUfVmjfDtJk1yd57qLshKj1w==
+  version "6.2.0"
+  resolved "https://registry.yarnpkg.com/graphql-yoga/-/graphql-yoga-6.2.0.tgz#74536507ef9da37b5e4479e33c6c0a2a52f436ff"
+  integrity sha512-JDMY7nMB2qzFcdU+dRMMaMRjl9leYoIqR31R4KJrYSQYKTuHYWZBbSCrdYuQ+fehBuoorRGxZGrv81iqFZZUzA==
   dependencies:
-    "@envelop/core" "^6.0.1"
+    "@envelop/core" "^6.0.2"
     "@envelop/instrumentation" "^2.0.1"
     "@graphql-hive/logger" "^1.1.1"
     "@graphql-tools/executor" "^4.1.2"
