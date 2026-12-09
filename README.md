@@ -6,6 +6,14 @@
 
 [https://the-guild.dev/graphql/stitching](https://the-guild.dev/graphql/stitching)
 
+## Examples
+
+The Schema Stitching handbook examples now live in the Mesh repository:
+
+[https://github.com/ardatan/graphql-mesh/tree/master/examples/stitching](https://github.com/ardatan/graphql-mesh/tree/master/examples/stitching)
+
+This repository keeps the documentation website for Schema Stitching.
+
 ## Contributions
 
 Contributions, issues and feature requests are very welcome. If you are using this package and fixed
