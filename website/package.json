@@ -23,7 +23,7 @@
     "@tailwindcss/postcss": "4.3.5",
     "@theguild/tailwind-config": "0.6.4",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "pagefind": "1.6.0",
     "postcss-lightningcss": "1.1.2",
     "tailwindcss": "4.3.5",
