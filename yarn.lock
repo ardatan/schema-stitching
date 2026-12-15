@@ -1740,10 +1740,10 @@
   dependencies:
     undici-types "~5.26.4"
 
-"@types/react@19.3.3":
-  version "19.3.3"
-  resolved "https://registry.yarnpkg.com/@types/react/-/react-19.3.3.tgz#eba04bdeb1862d66507c2b49ee23ab71d554cb04"
-  integrity sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==
+"@types/react@19.3.4":
+  version "19.3.4"
+  resolved "https://registry.yarnpkg.com/@types/react/-/react-19.3.4.tgz#882a2b342cabbe05d451dad63be6d55bce579c2f"
+  integrity sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==
   dependencies:
     csstype "^3.2.2"
 
@@ -3158,13 +3158,13 @@ glob-parent@^5.1.2:
   dependencies:
     is-glob "^4.0.1"
 
-glob@15.0.3:
-  version "15.0.3"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.3.tgz#caf92986b203a5bfe3fc8b71c5534308946ed86f"
-  integrity sha512-jS0UFLp3y/7+mmgtCmiEx/MVMXZFkDZrXXBOKwRD12dDrFCH6LAu0m1Px+irJN2ZMkS6GDpl+SWNNbujFicajg==
+glob@15.0.5:
+  version "15.0.5"
+  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.5.tgz#533857d6ee29c91791defe08b50785b51f30b425"
+  integrity sha512-mjC33OaVpvGP6fgQfG4IC/NdDnC50EgW0mTvOqMdW43l8UW7tU5iSUEhR8YgZ3z8lEiCCJKVocWcTmQgpnLIzw==
   dependencies:
-    minimatch "^11.0.12"
-    path-scurry "^4.1.0"
+    minimatch "^11.0.13"
+    path-scurry "^4.1.2"
 
 gopd@^1.0.1, gopd@^1.2.0:
   version "1.2.0"
@@ -4536,7 +4536,7 @@ minimatch@3.1.5:
   dependencies:
     brace-expansion "^1.1.7"
 
-minimatch@^11.0.12:
+minimatch@^11.0.13:
   version "11.0.13"
   resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.13.tgz#71d15b63ab3c587fff66f3bbdd4cd23a7b80479d"
   integrity sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==
@@ -4856,7 +4856,7 @@ path-key@^4.0.0:
   resolved "https://registry.yarnpkg.com/path-key/-/path-key-4.0.0.tgz#295588dc3aee64154f877adb9d780b81c554bf18"
   integrity sha512-haREypq7xkM7ErfgIyA0z+Bj4AGKlMSdlQE2jvJo6huWD1EdkKYV+G/T4nq0YEF2vgTT8kqMFKo1uHn950r4SQ==
 
-path-scurry@^4.1.0:
+path-scurry@^4.1.2:
   version "4.1.2"
   resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-4.1.2.tgz#c90d13278ca225826ff62241bab9eba849d61eb7"
   integrity sha512-oq4e9nNEdqaaFQVKfx2agcXj8kQbUq0R3dHXYuI5vOUfDKgCamsNKqvpeEaCTJa2MkYSvsfH9s2RH0CSIzoBug==
