@@ -42,7 +42,7 @@
     "lint-staged": "17.7.0",
     "patch-package": "8.0.1",
     "prettier": "3.10.3",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "resolutions": {
     "@xmldom/xmldom": "0.9.12",
