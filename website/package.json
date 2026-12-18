@@ -27,7 +27,7 @@
     "pagefind": "1.6.0",
     "postcss-lightningcss": "1.1.2",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "wrangler": "4.175.0"
   }
 }
