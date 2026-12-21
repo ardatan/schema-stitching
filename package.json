@@ -39,7 +39,7 @@
     "@theguild/prettier-config": "3.0.1",
     "@typescript/typescript6": "6.0.2",
     "husky": "9.1.7",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "patch-package": "8.0.1",
     "prettier": "3.10.3",
     "typescript": "7.1.2"
