@@ -28,6 +28,6 @@
     "postcss-lightningcss": "1.1.2",
     "tailwindcss": "4.3.5",
     "typescript": "7.1.2",
-    "wrangler": "4.176.2"
+    "wrangler": "4.177.0"
   }
 }
